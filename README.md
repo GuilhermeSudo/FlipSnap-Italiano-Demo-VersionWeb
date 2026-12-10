@@ -2,8 +2,8 @@
 
 Demo interativa de um app de flashcards para aprender italiano (PT ↔ IT), feita com HTML, CSS e JavaScript puros, sem frameworks, sem build e sem servidor.
 
-**▶ Demo online:** https://guilhermesudo.github.io/FlipSnap-Demo-VersionWeb/
-
+**▶ Demo online:** 
+https://guilhermesudo.github.io/FlipSnap-Italiano-Demo-VersionWeb
 > Esta é uma **amostra de portfólio com 14 frases**. O app completo tem banco de conteúdo expandido, progressão contínua, modos extras e versão mobile.
 
 ## O que a demo mostra
